@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+  text-decoration: none;
+}
+
+body {
+  background: black;
+}
+.fa-x-twitter {
+  font-size: 3rem;
+  color: white;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+.text-div {
+  margin-top: 10rem;
+  font-size: 2rem;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+.btn {
+  margin-top: 7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  height: 6vh;
+  width: 80%;
+  border-radius: 2rem;
+  font-size: 1.2rem;
+}
+button:hover {
+  cursor: pointer;
+}
+.fa-google {
+  font-size: 1.2rem;
+  margin: 0.7rem;
+}
+p,.info{
+color: white;
+margin-top: 2rem;
+text-align: center;
+}
+a{
+    color: rgb(81, 145, 255);
+}
+.log-in{
+    margin-top:3rem
+}
