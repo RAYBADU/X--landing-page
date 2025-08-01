@@ -37,10 +37,11 @@ body {
   align-items: center;
 }
 button {
-  height: 6vh;
+  height: 5vh;
   width: 80%;
   border-radius: 2rem;
   font-size: 1.2rem;
+  border-style: none;
 }
 button:hover {
   cursor: pointer;
