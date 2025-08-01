@@ -61,3 +61,19 @@ a{
 .log-in{
     margin-top:3rem
 }
+
+
+/* MEDIA QUERIES FOR TABLETS AND LARGER DEVICES */
+@media (min-width:700px) {
+  .container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .fa-x-twitter {
+  font-size: 10rem;
+  color: white;
+  margin-left: 6rem;
+  margin-top: 8rem;
+}
+}
